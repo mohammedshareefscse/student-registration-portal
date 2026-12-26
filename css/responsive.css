@@ -1,0 +1,17 @@
+@media(max-width:850px){
+nav{gap:14px}.brand{font-size:16px}
+fieldset{padding:20px}.choices{font-size:13px}
+}
+@media(max-width:720px){
+nav>a:not(.brand),.hero img{display:none}
+nav{height:70px}.brand{line-height:1.25}
+#help{padding:10px;white-space:nowrap}
+.hero{margin-top:18px;padding:24px 18px}.hero p{max-width:none;font-size:14px}
+.grid{grid-template-columns:100%}
+.status,.actions{flex-direction:column;align-items:stretch;gap:12px}
+progress{flex:1;width:auto}
+fieldset,dialog{padding:16px}
+legend{font-size:17px}legend i{padding:8px;margin-right:7px}
+.actions>* , .actions button{width:100%;text-align:center}
+th,td{padding:8px;font-size:13px}
+}

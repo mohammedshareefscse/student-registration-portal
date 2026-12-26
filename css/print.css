@@ -1,0 +1,12 @@
+@page{size:A4;margin:15mm}
+header,footer,.actions,.success i,dialog,.notice{display:none!important}
+body,th,td,caption,.success{background:white;color:black;font:10pt/1.3 Arial}
+main{width:100%}
+.success{padding:0;margin:0 0 12pt}
+.success p{font-size:10pt}
+h1{font-size:18pt}
+table{box-shadow:none;margin-bottom:10pt;break-inside:avoid}
+tr,.signature{break-inside:avoid}
+caption,th,td{padding:4pt;border:1px solid #aaa}
+caption,th{font-weight:bold}
+.signature{display:block;margin-top:35pt;text-align:right}
